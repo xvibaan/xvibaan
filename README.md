@@ -1,4 +1,4 @@
-# Hi, I'm ViBAAN MAURYA
+# Hi, I'm ViBAAN
 Developer building HOST AI — a personal autonomous AI system with security, approvals, and proof-first engineering.
 Based in India. Building for users in India, the USA, and worldwide.
 Currently building: HOST AI Master Brain, departments, model router, memory, approvals, dashboard; local + free-model routing zero-spend; Rust security workers; Hinglish local model benchmark gate ke baad.
