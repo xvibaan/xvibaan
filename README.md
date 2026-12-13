@@ -1,10 +1,30 @@
-# Hi, I'm ViBAAN
-Developer building HOST AI — a personal autonomous AI system with security, approvals, and proof-first engineering.
-Based in India. Building for users in India, the USA, and worldwide.
-Currently building: HOST AI Master Brain, departments, model router, memory, approvals, dashboard; local + free-model routing zero-spend; Rust security workers; Hinglish local model benchmark gate ke baad.
-Tech stack: Python, FastAPI, Ollama, SQLite, Rust, Ubuntu VPS, PM2, TypeScript, JavaScript, HTML/CSS, Telegram Bots, MCP.
-Featured: [HOST AI Hinglish Model](https://github.com/xvibaan/host-ai-hinglish-model) — a small 1.5B Hinglish (Hindi + English) AI model (GGUF) that runs offline on your own computer with Ollama.
-How I work: proof before production, security first fail-closed, zero-spend, original work.
-Learning: Rust, local LLM fine-tuning, secure multi-agent architecture.
-Connect: Instagram @hostai.studio, GitHub @xvibaan.
-Seekh raha hoon, bana raha hoon, har cheez proof ke saath.
+# Hi, I'm ViBAAN 👋
+
+**Developer & learner from India, building HOST AI — my own autonomous AI system.**
+
+I build in the open: Rust systems, local AI models, and tools that run light and private.
+
+## 🚀 Featured projects
+
+### 🧭 [HostNavik](https://github.com/xvibaan/hostnavik)
+**Rust AI browser without Chromium.** Fast, light, private — built for humans and AI agents alike, so AI can use the web too without carrying a giant browser engine.
+
+### 🌱 [RozgarAI](https://github.com/xvibaan/rozgarai)
+**Self-earning bot experiment.** An autonomous agent that tries to choose legal work and earn its own keep. Paper mode only — real earning not proven yet, no hype.
+
+### 🧠 HOST AI
+My main project: a personal AI OS with its own Hinglish model, a listen-and-see model (Host EchoSight), a Rust safety gate, and agents that work as teams. Built step by step, tested honestly, zero-spend on free infrastructure.
+
+## 🛠️ What I work with
+- **Rust** — safety gate, browser core, fast workers
+- **Python** — AI training, agents, automation
+- **TypeScript** — web apps and dashboards
+- **Local LLMs** — fine-tuning small models that run private and offline
+
+## 🎯 Principles
+- Private data stays private — local models for personal work
+- Honest status over hype — if it is not proven, I say so
+- Free and open where possible — MIT licensed projects for everyone
+
+---
+*Building in public, learning every day.*
