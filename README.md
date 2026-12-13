@@ -1,6 +1,6 @@
 # Hi, I'm ViBAAN 👋
 
-**Developer & learner from India, building HOST AI — my own autonomous AI system.**
+**Building HOST AI — a small Hinglish (Hindi + English) AI model that runs offline with Ollama. For users in India, the USA & worldwide.**
 
 I build in the open: Rust systems, local AI models, and tools that run light and private.
 
