@@ -7,19 +7,19 @@ I build in the open: Rust systems, local AI models, and tools that run light and
 ## Featured projects
 
 ### [HostNavik](https://github.com/xvibaan/hostnavik)
-Rust AI browser without Chromium. Fast, light, and private — built for humans and AI agents.
+Rust AI browser without Chromium, built for humans and AI agents. Honest status: **staging — production NO-GO** for now. In one dummy-page measurement it used 44.8 MB RAM versus 42.6 MB for Obscura; that is a dummy-page figure only, not a real-world benchmark claim.
 
 ### [HOST AI Hinglish Model](https://github.com/xvibaan/host-ai-hinglish-model)
 A small 1.5B Hinglish model for offline use with Ollama. Honest status: experimental, still being improved.
 
 ### [apikhoj](https://github.com/xvibaan/apikhoj)
-Offline Rust CLI to count, list, search, and export public API entries as JSON. Zero dependencies.
+Offline Rust CLI to count, list, search, and export public API entries as JSON. Zero dependencies, MIT. Verified snapshot (2026-12-16): 2,701 API entries across 51 categories, tests 9/9.
 
 ### [sansgloss](https://github.com/xvibaan/sansgloss)
-Rust scanner and agent skill that finds patterns making a website or admin panel look AI-generated.
+Rust scanner and agent skill that finds patterns making a website or admin panel look AI-generated. Free listing at traction stage, MIT — early, gathering real-world feedback.
 
 ### [kerfwell](https://github.com/xvibaan/kerfwell)
-Design-polish skill and dependency-free Rust checker for a quiet, premium interface finish.
+Design-polish skill and dependency-free Rust checker for a quiet, premium interface finish. Early release (0.1.0), MIT; the checker is a heuristic floor, not a design verdict.
 
 ### [RozgarAI](https://github.com/xvibaan/rozgarai)
 Self-earning bot experiment. Paper mode only — real earning is not proven yet.
