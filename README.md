@@ -2,9 +2,12 @@
 
 **Building HOST AI — a personal AI system with a small Hinglish (Hindi + English) model that runs offline. For users in India and worldwide.**
 
-I build in the open: Rust systems, local AI models, and tools that run light and private.
+I build in the open: Rust systems, a native Rust code editor, a headless AI browser, local/offline LLM models, and developer tools that run light, private, and zero-telemetry.
 
 ## Featured projects
+
+### [HostCode](https://github.com/xvibaan/hostcode)
+Native Rust code editor — no Electron, zero telemetry, fail-closed workspace trust. Honest status: **V1 (0.1.0) editor core + CLI**, graphical shell planned for V5.
 
 ### [HostNavik](https://github.com/xvibaan/hostnavik)
 Rust AI browser without Chromium, built for humans and AI agents. Honest status: **staging — production NO-GO** for now. In one dummy-page measurement it used 44.8 MB RAM versus 42.6 MB for Obscura; that is a dummy-page figure only, not a real-world benchmark claim.
